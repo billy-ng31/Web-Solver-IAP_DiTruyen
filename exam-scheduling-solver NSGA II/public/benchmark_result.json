@@ -1,0 +1,84 @@
+{
+    "total_score": 1601.79,
+    "charts": [
+        {
+            "name": "CongBang",
+            "penalty": 149.48
+        },
+        {
+            "name": "KhoangCach",
+            "penalty": 9.2
+        },
+        {
+            "name": "CongBangKhoangCach",
+            "penalty": 875.27
+        },
+        {
+            "name": "NhieuCaCungNgayKhacCoSo",
+            "penalty": 24
+        },
+        {
+            "name": "NghiNgoiChuaDu",
+            "penalty": 296
+        },
+        {
+            "name": "UuTienNguoiLonTuoi",
+            "penalty": 7.64
+        },
+        {
+            "name": "DaDangCongSu",
+            "penalty": 240.2
+        }
+    ],
+    "logs_hard": {
+        "RB1_TrungThoiGian": {
+            "pass": true,
+            "violations": 0,
+            "details": []
+        },
+        "RB2_DuGiamThi": {
+            "pass": true,
+            "violations": 0,
+            "details": []
+        },
+        "RB3_LienTiepKhacCoSo": {
+            "pass": true,
+            "violations": 0,
+            "details": []
+        }
+    },
+    "logs_soft": {
+        "RB4_CongBang": {
+            "score": 149.48,
+            "details": "Tổng độ lệch: 18.68 ca (Trung bình mu = 10.15)"
+        },
+        "RB5_ItNhat1Ca": {
+            "score": 0,
+            "details": "Có 0 cán bộ không được phân công ca nào."
+        },
+        "RB6_KhoangCach": {
+            "score": 9.2,
+            "details": "Tổng quãng đường di chuyển: 9201.0 km."
+        },
+        "RB7_CongBangKhoangCach": {
+            "score": 875.27,
+            "details": "Tổng độ lệch khoảng cách: 1750.53 km. Trung bình khoảng cách (mu): 126.04 km"
+        },
+        "RB8_NhieuCaCungNgayKhacCoSo": {
+            "score": 24,
+            "details": "Vi phạm 4 lần (gác >= 2 ca/ngày nhưng phải chạy khác cơ sở)."
+        },
+        "RB9_NghiNgoiChuaDu": {
+            "score": 296,
+            "details": "Vi phạm 74 lần trực 2 ca liên tiếp."
+        },
+        "RB10_UuTienNguoiLonTuoi": {
+            "score": 7.64,
+            "details": "Có 3 cán bộ >45t bị xếp quá số ca trần."
+        },
+        "RB11_DaDangCongSu": {
+            "score": 240.20000000000002,
+            "details": "Có 2402 cặp đôi phải gác chung với nhau >= 2 lần."
+        }
+    }
+}
